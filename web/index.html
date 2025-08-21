@@ -1,0 +1,122 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HNH Kiddies Store</title>
+  <meta name="description" content="The best clothing website for your kids" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { theme: { extend: { colors: { brand: { DEFAULT: '#FF7AB6', dark: '#FF4FA1' }, sky: '#7AD9FF', lemon: '#FFEB7A' } }, fontFamily: { sans: ['Fredoka', 'ui-sans-serif', 'system-ui'] } } };</script>
+  <style> .shadow-soft { box-shadow: 0 10px 25px rgba(0,0,0,0.08) } </style>
+</head>
+<body class="font-sans bg-white text-gray-800">
+  <header class="sticky top-0 z-20 bg-white/80 backdrop-blur border-b border-gray-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
+      <a href="#" class="flex items-center gap-2">
+        <span class="text-2xl" aria-hidden>🧸</span>
+        <span class="font-bold text-xl">HNH Kiddies</span>
+      </a>
+      <nav class="hidden sm:flex gap-6 text-sm">
+        <a href="#new" class="hover:text-brand">New</a>
+        <a href="#girls" class="hover:text-brand">Girls</a>
+        <a href="#boys" class="hover:text-brand">Boys</a>
+        <a href="#sale" class="hover:text-brand">Sale</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <input class="hidden md:block w-48 px-3 py-2 rounded-full bg-gray-100 focus:bg-white focus:ring-2 focus:ring-brand outline-none text-sm" placeholder="Search..." />
+        <button class="relative p-2 rounded-full hover:bg-gray-100" aria-label="Cart">🛒</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="bg-gradient-to-br from-brand/10 via-sky/10 to-lemon/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16 grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">Delightful outfits for happy kids</h1>
+          <p class="mt-4 text-gray-600 text-lg">Soft, durable, and playful styles they love—delivered fast.</p>
+          <div class="mt-6 flex gap-3">
+            <a href="#shop" class="inline-flex items-center justify-center px-5 py-3 rounded-full bg-brand text-white font-semibold hover:bg-brand-dark transition">Shop now</a>
+            <a href="#new" class="inline-flex items-center justify-center px-5 py-3 rounded-full bg-white border text-gray-800 font-semibold hover:shadow-soft transition">See new arrivals</a>
+          </div>
+        </div>
+        <div class="grid grid-cols-3 gap-3">
+          <div class="rounded-2xl bg-white p-4 shadow-soft"><img src="https://picsum.photos/seed/kids1/400/400" alt="Kids outfit 1" class="rounded-xl w-full h-full object-cover" /></div>
+          <div class="rounded-2xl bg-white p-4 shadow-soft"><img src="https://picsum.photos/seed/kids2/400/400" alt="Kids outfit 2" class="rounded-xl w-full h-full object-cover" /></div>
+          <div class="rounded-2xl bg-white p-4 shadow-soft"><img src="https://picsum.photos/seed/kids3/400/400" alt="Kids outfit 3" class="rounded-xl w-full h-full object-cover" /></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="shop" class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+      <div class="flex items-end justify-between">
+        <h2 class="text-2xl font-bold">Featured favorites</h2>
+        <a href="#" class="text-brand font-semibold text-sm">View all</a>
+      </div>
+      <div class="mt-6 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+        <article class="group">
+          <div class="aspect-square rounded-2xl bg-white p-3 shadow-soft overflow-hidden">
+            <img src="https://picsum.photos/seed/p1/600/600" alt="Product 1" class="rounded-xl w-full h-full object-cover transition group-hover:scale-105" />
+          </div>
+          <h3 class="mt-3 font-semibold">Rainbow Hoodie</h3>
+          <p class="text-sm text-gray-600">Ages 4-8 • Cotton blend</p>
+          <div class="mt-1 font-bold">9.99</div>
+        </article>
+        <article class="group">
+          <div class="aspect-square rounded-2xl bg-white p-3 shadow-soft overflow-hidden">
+            <img src="https://picsum.photos/seed/p2/600/600" alt="Product 2" class="rounded-xl w-full h-full object-cover transition group-hover:scale-105" />
+          </div>
+          <h3 class="mt-3 font-semibold">Playtime Tee Pack</h3>
+          <p class="text-sm text-gray-600">Ages 3-6 • 3-pack</p>
+          <div class="mt-1 font-bold">9.99</div>
+        </article>
+        <article class="group">
+          <div class="aspect-square rounded-2xl bg-white p-3 shadow-soft overflow-hidden">
+            <img src="https://picsum.photos/seed/p3/600/600" alt="Product 3" class="rounded-xl w-full h-full object-cover transition group-hover:scale-105" />
+          </div>
+          <h3 class="mt-3 font-semibold">Cozy Joggers</h3>
+          <p class="text-sm text-gray-600">Ages 5-10 • Fleece</p>
+          <div class="mt-1 font-bold">4.99</div>
+        </article>
+        <article class="group">
+          <div class="aspect-square rounded-2xl bg-white p-3 shadow-soft overflow-hidden">
+            <img src="https://picsum.photos/seed/p4/600/600" alt="Product 4" class="rounded-xl w-full h-full object-cover transition group-hover:scale-105" />
+          </div>
+          <h3 class="mt-3 font-semibold">Twirl Dress</h3>
+          <p class="text-sm text-gray-600">Ages 3-7 • Stretch knit</p>
+          <div class="mt-1 font-bold">4.99</div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-gray-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 grid sm:grid-cols-3 gap-8">
+      <div>
+        <div class="flex items-center gap-2"><span class="text-2xl">🧸</span><span class="font-bold">HNH Kiddies</span></div>
+        <p class="mt-3 text-sm text-gray-600">Playful styles for growing smiles.</p>
+      </div>
+      <div>
+        <h4 class="font-semibold">Shop</h4>
+        <ul class="mt-2 space-y-1 text-sm">
+          <li><a href="#girls" class="hover:text-brand">Girls</a></li>
+          <li><a href="#boys" class="hover:text-brand">Boys</a></li>
+          <li><a href="#new" class="hover:text-brand">New arrivals</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold">About</h4>
+        <ul class="mt-2 space-y-1 text-sm">
+          <li><a href="#shipping" class="hover:text-brand">Shipping</a></li>
+          <li><a href="#returns" class="hover:text-brand">Returns</a></li>
+          <li><a href="#contact" class="hover:text-brand">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="text-center text-xs text-gray-500 pb-8">© <span id="y"></span> HNH Kiddies Store</div>
+  </footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
