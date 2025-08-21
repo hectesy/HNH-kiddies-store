@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+	--color-bg: 255 250 252;
+	--color-text: 17 24 39;
+}
+
+html,
+body,
+:root {
+	height: 100%;
+}
+
+body {
+	background-color: rgb(var(--color-bg));
+	color: rgb(var(--color-text));
+}
+
+.container-padded {
+	@apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.btn {
+	@apply inline-flex items-center justify-center rounded-xl font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none;
+}
+
+.btn-primary {
+	@apply bg-brand-pink text-white hover:bg-brand-purple focus-visible:ring-brand-blue;
+}
+
+.btn-outline {
+	@apply border-2 border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white;
+}
+
+.card {
+	@apply bg-white rounded-2xl shadow-sm border border-gray-100;
+}
